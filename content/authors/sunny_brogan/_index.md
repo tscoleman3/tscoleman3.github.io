@@ -19,7 +19,7 @@ role: Research Associate
 # Organizations/Affiliations
 organizations:
   - name: Southeastern Louisiana University 
-  - name: (February 2025 – present)
+  - name: (February 2025 – October 2026)
     url: ''
 
 # Short bio (displayed in user profile at end of posts)

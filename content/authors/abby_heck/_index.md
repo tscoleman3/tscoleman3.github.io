@@ -29,7 +29,6 @@ interests:
   - Ichthyology
   - Microbiology
   - Genomics
-  - eDNA
 
 education:
   courses:
@@ -49,7 +48,7 @@ email: ''
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Committee Service
+  - Graduate Students
 ---
 
-Abby (she/her) is an M.Sc. student at Southeastern Louisiana University in the Department of Biological Sciences advised by Dr. Kyle Piller. 
+Abby (she/her) is an M.Sc. student at Southeastern Louisiana University in the Department of Biological Sciences coadvised by Dr. Kyle Piller and me. 

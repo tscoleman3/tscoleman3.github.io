@@ -19,7 +19,7 @@ role: Research Associate
 # Organizations/Affiliations
 organizations:
   - name: Southeastern Louisiana University 
-  - name: (November 2024 – present)
+  - name: (November 2024 – December 2026)
     url: ''
 
 # Short bio (displayed in user profile at end of posts)
@@ -27,6 +27,7 @@ bio:
 
 interests:
   - Environmental DNA
+  - Fisheries
 
 education:
   courses:
@@ -49,8 +50,8 @@ email: ''
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Researchers
+  - Past Researchers
 ---
 
-Cam (she/her) is a research associate for the Lake Maurepas Monitoring Program at Southeastern Louisiana University in the Center for Environmental Research and Department of Biological Sciences. She leads the Lake Maurepas eDNA sampling.
+Cam (she/her) was a research associate for the Lake Maurepas Monitoring Program at Southeastern Louisiana University in the Center for Environmental Research and Department of Biological Sciences.
 

@@ -39,17 +39,11 @@ share: false
 *Poster*  
 **{{< mention "grayce_cunningham" >}}, {{< mention "admin" >}}, and Kyle R. Piller**
 
-[![Poster thumbnail](grayce_poster.jpg)](grayce_poster.pdf)  
-*Click to view full poster (PDF)*
-
 ---
 
 ### **Assessing the efficacy of using eDNA to determine biomass and abundance of anchovies (*Anchoa mitchilli* and *A. hepsetus*) in Lake Maurepas**  
 *Poster*  
 **{{< mention "tilly_newell" >}}, {{< mention "admin" >}}, David Camak, and Kyle R. Piller**
-
-[![Poster thumbnail](tilly_poster.jpg)](tilly_poster.pdf)  
-*Click to view full poster (PDF)*
 
 ---
 

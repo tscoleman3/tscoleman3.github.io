@@ -53,8 +53,8 @@ email: ''
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Researchers
+  - Past Researchers
 ---
 
-Sunny (she/her) is a research associate for the Lake Maurepas Monitoring Program at Southeastern Louisiana University in the Center for Environmental Research and Department of Biological Sciences. She brings decades of invaluable experience to our team. Sunny primarily assists the Lake Maurepas aquatics sampling.
+Sunny (she/her) was a research associate for the Lake Maurepas Monitoring Program at Southeastern Louisiana University in the Center for Environmental Research and Department of Biological Sciences. She brought decades of invaluable experience to our team. She now works her dream job for Louisiana Department of Wildlife and Fisheries.
 

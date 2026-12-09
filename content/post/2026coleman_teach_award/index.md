@@ -1,5 +1,5 @@
 ---
-title: "Tyler Steven Coleman awarded a 2026 Praise the Pride Award"
+title: "Tyler Steven Coleman awarded 2026 Praise the Pride Award Recognition"
 date: 2026-03-10
 authors: ["admin"]
 summary: "This award was created to honor faculty members who go above and beyond for their students."

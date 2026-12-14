@@ -54,7 +54,7 @@ email: ''
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Committee Alumni
+  - Researchers
 ---
 
 Ben (he/him) is a familiar face, as he previously allowed me to be on his M.Sc. committee. He is now a research associate for the Lake Maurepas Monitoring Program at Southeastern Louisiana University in the Center for Environmental Research and Department of Biological Sciences. He is assisting the aquatics team with research, while pursuing Ph.D. opportunities.

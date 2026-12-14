@@ -39,9 +39,6 @@ education:
 #   For an email link, use "fas" icon pack, "envelope" icon, and a link in the
 #   form "mailto:your-email@example.com" or "#contact" for contact widget.
 social:
-  - icon: linkedin
-    icon_pack: fab
-    link: https://www.linkedin.com/in/molly-kilpatrick-14b9a3191/
 
 # Enter email to display Gravatar (if Gravatar enabled in Config)
 email: ''
